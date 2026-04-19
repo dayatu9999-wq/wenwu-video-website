@@ -303,6 +303,7 @@ export default function ModelsPage() {
               <Link href="/cases" className="text-gray-700 hover:text-primary-600 transition">案例展示</Link>
               <Link href="/models" className="text-primary-600 font-medium">模特资料</Link>
               <Link href="/koc" className="text-gray-700 hover:text-primary-600 transition">KOC代发</Link>
+              <Link href="/content-commerce" className="text-gray-700 hover:text-primary-600 transition">内容电商</Link>
               <Link href="/order" className="bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition">
                 立即下单
               </Link>
@@ -324,6 +325,7 @@ export default function ModelsPage() {
               <Link href="/cases" className="block py-2 text-gray-700">案例展示</Link>
               <Link href="/models" className="block py-2 text-primary-600 font-medium">模特资料</Link>
               <Link href="/koc" className="block py-2 text-gray-700">KOC代发</Link>
+              <Link href="/content-commerce" className="block py-2 text-gray-700">内容电商</Link>
               <Link href="/order" className="block py-2 text-primary-600 font-medium">立即下单</Link>
             </div>
           </div>

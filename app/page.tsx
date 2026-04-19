@@ -56,6 +56,7 @@ export default function Home() {
               <Link href="/cases" className="text-gray-700 hover:text-primary-600 transition">案例展示</Link>
               <Link href="/models" className="text-gray-700 hover:text-primary-600 transition">模特资料</Link>
               <Link href="/koc" className="text-gray-700 hover:text-primary-600 transition">KOC代发</Link>
+              <Link href="/content-commerce" className="text-gray-700 hover:text-primary-600 transition">内容电商</Link>
               <Link href="/about" className="text-gray-700 hover:text-primary-600 transition">关于我们</Link>
               <Link href="/contact" className="text-gray-700 hover:text-primary-600 transition">联系我们</Link>
               <a 
@@ -86,6 +87,7 @@ export default function Home() {
               <Link href="/cases" className="block py-2 text-gray-700">案例展示</Link>
               <Link href="/models" className="block py-2 text-gray-700">模特资料</Link>
               <Link href="/koc" className="block py-2 text-gray-700">KOC代发</Link>
+              <Link href="/content-commerce" className="block py-2 text-gray-700">内容电商</Link>
               <Link href="/about" className="block py-2 text-gray-700">关于我们</Link>
               <Link href="/contact" className="block py-2 text-gray-700">联系我们</Link>
               <a 

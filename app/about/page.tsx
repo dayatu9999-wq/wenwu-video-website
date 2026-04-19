@@ -58,6 +58,7 @@ export default function AboutPage() {
               <Link href="/" className="text-gray-700 hover:text-primary-600 transition">首页</Link>
               <Link href="/cases" className="text-gray-700 hover:text-primary-600 transition">案例展示</Link>
               <Link href="/koc" className="text-gray-700 hover:text-primary-600 transition">KOC代发</Link>
+              <Link href="/content-commerce" className="text-gray-700 hover:text-primary-600 transition">内容电商</Link>
               <Link href="/about" className="text-primary-600 font-medium">关于我们</Link>
               <Link href="/contact" className="text-gray-700 hover:text-primary-600 transition">联系我们</Link>
               <Link href="/order" className="bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition">
@@ -77,6 +78,7 @@ export default function AboutPage() {
               <Link href="/" className="block py-2 text-gray-700">首页</Link>
               <Link href="/cases" className="block py-2 text-gray-700">案例展示</Link>
               <Link href="/koc" className="block py-2 text-gray-700">KOC代发</Link>
+              <Link href="/content-commerce" className="block py-2 text-gray-700">内容电商</Link>
               <Link href="/about" className="block py-2 text-primary-600 font-medium">关于我们</Link>
               <Link href="/contact" className="block py-2 text-gray-700">联系我们</Link>
               <Link href="/order" className="block py-2 text-primary-600 font-medium">立即下单</Link>
